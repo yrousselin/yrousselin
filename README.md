@@ -27,7 +27,13 @@ I determine crystal structures for chemistry research teams, and I write small *
 |---|---|
 | [apex6-report](https://github.com/yrousselin/apex6-report) | Experimental report from APEX6 / SAINT files (cell, data collection, statistics, data-quality summary), as a macOS / Windows app or a Python script |
 
-Each project has an English (README) and a French (LISEZMOI) guide, with installation instructions for macOS and Windows.
+## 📈 Desktop applications
+
+| Project | What it does |
+|---|---|
+| [xrd-viewer](https://github.com/yrousselin/xrd-viewer) | Guided viewer for powder X-ray diffraction patterns (XRDML, XY) with powder pattern simulation from CIF files, peak search and phase matching |
+
+Each project has an English guide (README) with installation instructions for macOS and Windows; most also have a French one (LISEZMOI).
 
 ## 🚵 Outside the lab
 
